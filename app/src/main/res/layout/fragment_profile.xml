@@ -52,7 +52,7 @@
                     android:id="@+id/tvHandle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="kishan_455"
+                    android:text="@string/kishan_455"
                     android:textStyle="bold"
                     android:textSize="22sp"
                     android:layout_marginTop="8dp"/>
@@ -61,7 +61,7 @@
                     android:id="@+id/tvFullName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Kishan Garhwal"
+                    android:text="@string/Kishan_Garhwal"
                     android:textSize="16sp"
                     android:layout_marginBottom="4dp"/>
 
@@ -69,7 +69,7 @@
                     android:id="@+id/tvRank"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Pupil"
+                    android:text="@string/Pupil"
                     android:textColor="@android:color/holo_blue_dark"
                     android:textSize="16sp"
                     android:layout_marginTop="4dp"/>
@@ -78,7 +78,7 @@
                     android:id="@+id/tvContestRating"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Contest rating: 3000 (max. pupil, 3000)"
+                    android:text="@string/Contest_Rating"
                     android:layout_marginTop="8dp"
                     android:textSize="15sp"/>
 
@@ -86,7 +86,7 @@
                     android:id="@+id/tvContribution"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Contribution: 0"
+                    android:text="@string/Contribution"
                     android:layout_marginTop="4dp"
                     android:textSize="15sp"/>
 
@@ -94,7 +94,7 @@
                     android:id="@+id/tvFriends"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Friend of: x users"
+                    android:text="@string/Friend_of"
                     android:layout_marginTop="4dp"
                     android:textSize="15sp"/>
 
@@ -102,7 +102,7 @@
                     android:id="@+id/tvCity"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="City: null"
+                    android:text="@string/City"
                     android:layout_marginTop="4dp"
                     android:textSize="14sp"/>
 
@@ -110,7 +110,7 @@
                     android:id="@+id/tvCountry"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Country: null"
+                    android:text="@string/Country"
                     android:layout_marginTop="4dp"
                     android:textSize="14sp"/>
 
@@ -118,7 +118,7 @@
                     android:id="@+id/tvOrganization"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Organization: Unknown Academy"
+                    android:text="@string/Organization"
                     android:layout_marginTop="4dp"
                     android:textSize="14sp"/>
 
@@ -126,7 +126,7 @@
                     android:id="@+id/tvBlogEntries"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Blogs: 0"
+                    android:text="@string/Blogs"
                     android:layout_marginTop="4dp"
                     android:textSize="15sp"/>
 
@@ -134,7 +134,7 @@
                     android:id="@+id/tvRatedList"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Active rated users: 0"
+                    android:text="@string/Active_Rated_User"
                     android:layout_marginTop="4dp"
                     android:textSize="15sp"/>
 
@@ -142,7 +142,7 @@
                     android:id="@+id/btnChangeHandle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Change Handle"
+                    android:text="@string/change_Handle"
                     android:layout_marginTop="16dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>

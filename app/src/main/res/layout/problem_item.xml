@@ -17,7 +17,7 @@
             android:id="@+id/textTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Problem Name"
+            android:text="@string/Problem_name"
             android:textStyle="bold"
             android:textSize="16sp"
             android:layout_marginBottom="2dp"/>
@@ -26,7 +26,7 @@
             android:id="@+id/textIndex"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Index: A"
+            android:text="@string/Index_A"
             android:textSize="14sp"
             android:layout_marginBottom="2dp"/>
 
@@ -34,7 +34,7 @@
             android:id="@+id/textRating"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Rating: 1200"
+            android:text="@string/Rating_1200"
             android:textSize="14sp"
             android:layout_marginBottom="2dp"/>
 
@@ -42,7 +42,7 @@
             android:id="@+id/textTags"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Tags: math, greedy"
+            android:text="@string/Tage_math_greedy"
             android:textSize="13sp"
             android:layout_marginBottom="2dp"/>
 
@@ -50,7 +50,7 @@
             android:id="@+id/textSolved"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Solved by: 5123 users"
+            android:text="@string/SolvedBy"
             android:textSize="13sp"/>
     </LinearLayout>
 </androidx.cardview.widget.CardView>

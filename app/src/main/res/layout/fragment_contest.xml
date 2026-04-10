@@ -24,7 +24,7 @@
         android:id="@+id/btnSort"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Filter"
+        android:text="@string/Filter"
         app:cornerRadius="12dp"
         android:layout_gravity="bottom|center"
         android:layout_marginBottom="16dp"

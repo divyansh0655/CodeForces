@@ -45,11 +45,11 @@
         android:layout_weight="1"
         android:textColor="@android:color/holo_red_dark"
         android:layout_marginTop="6dp"
-        android:text="00:00:00" />
+        android:text="@string/timer" />
 
     <ImageButton
         android:id="@+id/btnOpenContest"
-        android:contentDescription="View on Codeforces"
+        android:contentDescription="@string/View_on_Codeforces"
         android:src="@drawable/ic_redirect"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

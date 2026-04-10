@@ -2,4 +2,54 @@
     <string name="app_name">CodeForces</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="timer">00:00:00</string>
+    <string name="View_on_Codeforces">View on Codeforces</string>
+    <string name="Problem_name">Problem Name</string>
+    <string name="Index_A">Index: A</string>
+    <string name="Rating_1200">Rating: 1200</string>
+    <string name="Tage_math_greedy">Tags: math, greedy</string>
+    <string name="SolvedBy">Solved by: 5123 users</string>
+    <string name="kishan_455">kishan_455</string>
+    <string name="Kishan_Garhwal">Kishan Garhwal</string>
+    <string name="Pupil">Pupil</string>
+    <string name="Contest_Rating">Contest rating:3000(max. pupil, 3000)</string>
+    <string name="Contribution">Contribution: 0</string>
+    <string name="Friend_of">Friend of: x users</string>
+    <string name="City">City:null</string>
+    <string name="Country">Country:null</string>
+    <string name="Organization">Organization: Unknown Academy</string>
+    <string name="Blogs">Blogs: 0</string>
+    <string name="Active_Rated_User">Active Rated Users: 0</string>
+    <string name="change_Handle">Change Handle</string>
+    <string name="MaxRating">Max Rating</string>
+    <string name="MinRating">Min Rating</string>
+    <string name="Apply">Apply</string>
+    <string name="math">Math</string>
+    <string name="greedy">Greedy</string>
+    <string name="implementation">Implementation</string>
+    <string name="BruteForce">Brute Force</string>
+    <string name="Constructive_Algorithm">Constructive Algorithm</string>
+    <string name="Strings">Strings</string>
+    <string name="sorting">Sorting</string>
+    <string name="NumberTheory">Number Theory</string>
+    <string name="BinarySearch">Binary Search</string>
+    <string name="Games">Games</string>
+    <string name="DP">DP</string>
+    <string name="TwoPointer">Two Pointers</string>
+    <string name="DataStructure">Data Structures</string>
+    <string name="Combinatorics">Combinatorics</string>
+    <string name="Geometry">Geometry</string>
+    <string name="TernarySearch">Ternary Search</string>
+    <string name="Special">*Special</string>
+    <string name="bitmask">Bitmasks</string>
+    <string name="Dfs_similar">Dfs and Similar</string>
+    <string name="GraphsMatching">Graph Matching</string>
+    <string name="Graphs">Graphs</string>
+    <string name="Sort_by_time">Sort by Uploaded Time:</string>
+    <string name="Filter">Filter</string>
+    <string name="Enter_Username">Enter Codeforces Username</string>
+    <string name="Submit">Submit</string>
+
+    
+    
 </resources>
