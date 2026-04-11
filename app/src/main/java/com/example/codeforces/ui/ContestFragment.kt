@@ -78,7 +78,7 @@ class ContestFragment : Fragment() {
                             // ✅ Step 4: Update adapter safely
                             allContests.clear()
                             allContests.addAll(contests)
-                            adapter.submitList(contests)
+                            adapter.submitList(contests.sortedBy { it.startTimeSeconds })
 
                             // Show recycler view
                             binding.recyclerViewContests.visibility = View.VISIBLE
@@ -152,7 +152,8 @@ class ContestFragment : Fragment() {
                     binding.recyclerViewContests.visibility = View.VISIBLE
                     binding.emptyView.visibility = View.GONE
                     adapter.submitList(filtered)
-                }
+                }.sortedBy { it.startTimeSeconds }
+                adapter.submitList(filtered)
             }
             .show()
     }
