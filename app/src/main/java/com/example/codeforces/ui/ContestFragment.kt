@@ -15,6 +15,7 @@ import com.example.codeforces.models.Contest
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
+import com.example.codeforces.adapter.SkeletonAdapter
 
 class ContestFragment : Fragment() {
 
@@ -31,7 +32,21 @@ class ContestFragment : Fragment() {
         _binding = FragmentContestBinding.inflate(inflater, container, false)
         return binding.root
     }
+    private fun showShimmer() {
+        binding.shimmerViewContainer.visibility = View.VISIBLE
+        binding.recyclerViewContests.visibility = View.GONE
 
+        binding.shimmerRecyclerView.layoutManager = LinearLayoutManager(requireContext())
+        binding.shimmerRecyclerView.adapter = SkeletonAdapter()
+
+        binding.shimmerViewContainer.startShimmer()
+    }
+    private fun hideShimmer() {
+        binding.shimmerViewContainer.stopShimmer()
+        binding.shimmerViewContainer.visibility = View.GONE
+
+        binding.recyclerViewContests.visibility = View.VISIBLE
+    }
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         setupRecyclerView()
@@ -49,9 +64,10 @@ class ContestFragment : Fragment() {
     }
 
     private fun fetchContestList() {
+        showShimmer()
         // ✅ Step 1: Show loader, hide list
-        binding.progressBarContests.visibility = View.VISIBLE
-        binding.recyclerViewContests.visibility = View.GONE
+//        binding.progressBarContests.visibility = View.VISIBLE
+//        binding.recyclerViewContests.visibility = View.GONE
 
         try {
             RetrofitInstance.api.getContestList().enqueue(object : Callback<ApiResponse<List<Contest>>> {
@@ -59,6 +75,7 @@ class ContestFragment : Fragment() {
                     call: Call<ApiResponse<List<Contest>>>,
                     response: Response<ApiResponse<List<Contest>>>
                 ) {
+                    hideShimmer()
                     // ✅ Step 2: Prevent crash if fragment not attached
                     if (!isAdded || _binding == null) return
 
